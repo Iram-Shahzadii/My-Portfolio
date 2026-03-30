@@ -29,7 +29,6 @@ You can view the live website here:
 
 ## 📂 Project Structure
 ```text
-├── images/             # Icons, Project Screenshots, and Certificates
 ├── index.html          # Main HTML structure
 ├── style.css           # Custom styling and animations
 ├── script.js           # Interactive features and modal logic
@@ -45,7 +44,7 @@ git clone [https://github.com/Iram-Shahzadii/My-Portfolio.git](https://github.co
 cd My-Portfolio
 3. Open index.html in your favorite browser.
 🤝 Connect with Me
-LinkedIn: Iram Shahzadi
-GitHub: @Iram-Shahzadii
-X (Twitter): @IramShahzadi_
+LinkedIn: [Iram Shahzadi](https://www.linkedin.com/in/iram-shahzadi-5294a6329)
+GitHub: [@Iram-Shahzadii](https://github.com/Iram-Shahzadi)
+X (Twitter):[ @IramShahzadi_](https://x.com/IramShahzadi_)
 Developed with ❤️ by Iram Shahzadi.
